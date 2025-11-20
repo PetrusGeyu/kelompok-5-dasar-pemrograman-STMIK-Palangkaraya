@@ -1,0 +1,123 @@
+/* RESET DASAR */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  color: white;
+  list-style: none;
+  text-decoration: none;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0a6d1b;
+  padding: 16px 40px;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 600;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+nav ul {
+  display: flex;
+  gap: 2rem;
+}
+
+nav ul li a {
+  font-size: 1.1rem;
+  font-family: "Times New Roman", Times, serif;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #dcdcdc;
+}
+
+/* HERO / MAIN */
+main {
+  position: relative;
+   min-height: calc(100vh - 80px);/* ganti dari height ke min-height */
+  color: white;
+  display: grid;
+  place-items: center; /* lebih ringkas */
+  text-align: center;
+  background: url("https://perishablepress.com/wp/wp-content/images/2007/misc-chunks/syntax-highlight.png");
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+
+/* BLUR OVERLAY */
+main::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  backdrop-filter: blur(8px);
+  background: rgba(0,0,0,0.4);
+  z-index: 1;
+}
+
+main > * {
+  position: relative;
+  z-index: 2;
+}
+
+.konten {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* TEXT */
+.hero-title {
+  font-size: 48px;
+  font-weight: 700;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+.hero-subtitle {
+  font-size: 20px;
+  font-weight: 400;
+  max-width: 800px;
+  margin: 0 auto;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.5);
+}
+
+/* BUTTON */
+.btn-learn {
+  background-color: #28a745;
+  padding: 12px 28px;
+  border-radius: 50px;
+  font-size: 20px;
+  font-weight: 600;
+  transition: 0.3s;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.btn-learn:hover {
+  background-color: #218838;
+  transform: scale(1.07);
+}
+
+.btn-learn:active {
+  transform: scale(0.98);
+}
+
+/* FOOTER */
+footer {
+  background-color: #0a6d1b;
+  text-align: center;
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
